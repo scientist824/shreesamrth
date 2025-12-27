@@ -1,6 +1,6 @@
 # Shree Samarth Classes
 
-This is the tuition application for Shree Samarth Classes Asond.
+This is the tuition application for Shree Samarth Classes Asond - a website for deploying and hosting the Samarth class platform.
 
 ## Deployment Instructions for Vercel
 
