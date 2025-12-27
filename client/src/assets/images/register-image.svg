@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <style>
+    .primary { fill: #f2741d; }
+    .primary-light { fill: #f59342; }
+    .primary-lighter { fill: #feedd; }
+    .accent { fill: #ffffff; }
+    .text-dark { fill: #333333; }
+  </style>
+  
+  <!-- Background -->
+  <rect width="400" height="500" fill="#f8f9fa" />
+  
+  <!-- Decorative elements -->
+  <circle cx="200" cy="100" r="80" class="primary-light" opacity="0.2" />
+  <circle cx="320" cy="400" r="60" class="primary-light" opacity="0.1" />
+  <circle cx="50" cy="450" r="40" class="primary-light" opacity="0.1" />
+  
+  <!-- Book stack -->
+  <rect x="100" y="200" width="200" height="30" rx="2" class="primary" />
+  <rect x="110" y="170" width="200" height="30" rx="2" class="primary-light" />
+  <rect x="90" y="230" width="200" height="30" rx="2" class="primary-lighter" />
+  
+  <!-- Student figure -->
+  <circle cx="200" cy="120" r="30" class="primary" /> <!-- Head -->
+  <rect x="185" y="150" width="30" height="60" rx="10" class="primary" /> <!-- Body -->
+  
+  <!-- Graduation cap -->
+  <rect x="170" y="100" width="60" height="10" rx="2" class="text-dark" />
+  <polygon points="200,90 220,100 200,110 180,100" class="text-dark" />
+  <line x1="200" y1="90" x2="220" y2="120" stroke="#333333" stroke-width="2" />
+  <circle cx="220" cy="120" r="5" class="primary" />
+  
+  <!-- Pencil -->
+  <rect x="250" y="280" width="100" height="10" rx="2" transform="rotate(45, 250, 280)" class="primary-light" />
+  <polygon points="320,210 330,220 310,240 300,230" class="primary" />
+  
+  <!-- Text elements -->
+  <text x="200" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" class="primary">Register Now</text>
+  <text x="200" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" class="text-dark">Join Shree Samarth Classes</text>
+  
+  <!-- Decorative lines -->
+  <line x1="100" y1="400" x2="300" y2="400" stroke="#f2741d" stroke-width="2" stroke-dasharray="5,5" />
+  <line x1="150" y1="420" x2="250" y2="420" stroke="#f59342" stroke-width="2" />
+</svg>
